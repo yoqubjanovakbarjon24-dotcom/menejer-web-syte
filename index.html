@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <title>LAVISTA Restaurant</title>
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>LAVISTA</h1>
+                <p>RESTAURANT</p>
+            </div>
+
+            <div class="admin-profile">
+                <div class="admin-img">A</div>
+                <div>
+                    <h3>Akbarjon</h3>
+                    <p>Administrator</p>
+                </div>
+            </div>
+
+            <nav class="navigation">
+                <p class="nav-title">ASOSIY</p>
+                <a href="#dashboard" class="active">Dashboard</a>
+                <a href="#orders">Buyurtmalar</a>
+                <a href="#menu">Taomlar menyusi</a>
+                <a href="#tables">Stollar</a>
+
+                <p class="nav-title">BOSHQARUV</p>
+                <a href="#staff">Xodimlar</a>
+                <a href="#inventory">Mahsulotlar</a>
+                <a href="#customers">Mijozlar</a>
+                <a href="#reservations">Bronlar</a>
+
+                <p class="nav-title">HISOBOTLAR</p>
+                <a href="#reports">Hisobotlar</a>
+                <a href="#expenses">Xarajatlar</a>
+                <a href="#settings">Sozlamalar</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>LAVISTA RESTAURANT</p>
+                <span>Management System</span>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div class="page-title">
+                    <h2>Dashboard</h2>
+                    <p>Restoran boshqaruv paneli</p>
+                </div>
+
+                <div class="topbar-right">
+                    <div class="date-box">
+                        <span>Bugungi sana</span>
+                        <h4 id="todayDate">10.12.2026</h4>
+                    </div>
+
+                    <div class="notification">
+                        <span>3</span>
+                        <b>Bildirishnoma</b>
+                    </div>
+
+                    <div class="top-avatar">A</div>
+                </div>
+            </header>
+
+            <section class="welcome-section" id="dashboard">
+                <div class="welcome-text">
+                    <p class="gold-text">LAVISTA RESTAURANT</p>
+                    <h1>Xush kelibsiz, Akbarjon!</h1>
+                    <p>
+                        Restoran faoliyatini bitta joydan boshqaring.
+                        Bugungi ishlaringizni shu sahifadan kuzatishingiz mumkin.
+                    </p>
+                    <a href="#orders" class="gold-button">Buyurtmalarni ko'rish</a>
+                </div>
+
+                <div class="welcome-image">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900" alt="Restaurant">
+                </div>
+            </section>
+
+            <section class="statistics">
+                <div class="stat-card">
+                    <div class="stat-icon">01</div>
+                    <p>Bugungi daromad</p>
+                    <h2>4 850 000 so'm</h2>
+                    <span class="positive">+12% o'tgan kunga nisbatan</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">02</div>
+                    <p>Buyurtmalar</p>
+                    <h2>128 ta</h2>
+                    <span class="positive">+8 ta yangi buyurtma</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">03</div>
+                    <p>Mijozlar</p>
+                    <h2>96 ta</h2>
+                    <span class="positive">Bugungi tashriflar</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">04</div>
+                    <p>Bo'sh stollar</p>
+                    <h2>08 ta</h2>
+                    <span class="neutral">Jami 24 ta stol</span>
+                </div>
+            </section>
+
+            <section class="content-section" id="orders">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">RESTORAN FAOLIYATI</p>
+                        <h2>Oxirgi buyurtmalar</h2>
+                    </div>
+                    <button class="outline-button" id="orderButton">Barchasini ko'rish</button>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Buyurtma</th>
+                                <th>Mijoz</th>
+                                <th>Taom</th>
+                                <th>Stol</th>
+                                <th>Summa</th>
+                                <th>Holati</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="orderList">
+                            <tr>
+                                <td>#LV001</td>
+                                <td>Ali Valiyev</td>
+                                <td>Osh</td>
+                                <td>01</td>
+                                <td>45 000 so'm</td>
+                                <td><span class="status completed">Tayyor</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#LV002</td>
+                                <td>Jasur Karimov</td>
+                                <td>Steyk</td>
+                                <td>04</td>
+                                <td>120 000 so'm</td>
+                                <td><span class="status waiting">Kutilmoqda</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#LV003</td>
+                                <td>Madina Aliyeva</td>
+                                <td>Pizza</td>
+                                <td>08</td>
+                                <td>85 000 so'm</td>
+                                <td><span class="status cooking">Tayyorlanmoqda</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#LV004</td>
+                                <td>Azizbek Sobirov</td>
+                                <td>Lavash</td>
+                                <td>02</td>
+                                <td>35 000 so'm</td>
+                                <td><span class="status completed">Tayyor</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#LV005</td>
+                                <td>Shahnoza Umarova</td>
+                                <td>Salat</td>
+                                <td>06</td>
+                                <td>28 000 so'm</td>
+                                <td><span class="status waiting">Kutilmoqda</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#LV006</td>
+                                <td>Bekzod Ismoilov</td>
+                                <td>Burger</td>
+                                <td>10</td>
+                                <td>55 000 so'm</td>
+                                <td><span class="status cooking">Tayyorlanmoqda</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="two-columns">
+                <div class="panel sales-panel">
+                    <div class="section-heading">
+                        <div>
+                            <p class="gold-text">MOLIYAVIY HOLAT</p>
+                            <h2>Haftalik daromad</h2>
+                        </div>
+                        <span class="small-label">Bu hafta</span>
+                    </div>
+
+                    <div class="sales-total">
+                        <h2>28 450 000 so'm</h2>
+                        <p>Haftalik umumiy daromad</p>
+                    </div>
+
+                    <div class="chart">
+                        <div class="chart-item">
+                            <div class="bar" style="height: 45%;"></div>
+                            <span>Du</span>
+                        </div>
+
+                        <div class="chart-item">
+                            <div class="bar" style="height: 70%;"></div>
+                            <span>Se</span>
+                        </div>
+
+                        <div class="chart-item">
+                            <div class="bar" style="height: 55%;"></div>
+                            <span>Cho</span>
+                        </div>
+
+                        <div class="chart-item">
+                            <div class="bar" style="height: 85%;"></div>
+                            <span>Pay</span>
+                        </div>
+
+                        <div class="chart-item">
+                            <div class="bar" style="height: 65%;"></div>
+                            <span>Ju</span>
+                        </div>
+
+                        <div class="chart-item">
+                            <div class="bar active-bar" style="height: 100%;"></div>
+                            <span>Sha</span>
+                        </div>
+
+                        <div class="chart-item">
+                            <div class="bar" style="height: 75%;"></div>
+                            <span>Ya</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel popular-panel">
+                    <div class="section-heading">
+                        <div>
+                            <p class="gold-text">ENG KO'P SOTILGAN</p>
+                            <h2>Mashhur taomlar</h2>
+                        </div>
+                    </div>
+
+                    <div class="popular-food">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=200" alt="Osh">
+                        <div>
+                            <h3>Milliy osh</h3>
+                            <p>Bugun 45 ta sotildi</p>
+                        </div>
+                        <strong>45</strong>
+                    </div>
+
+                    <div class="popular-food">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=200" alt="Pizza">
+                        <div>
+                            <h3>Italian Pizza</h3>
+                            <p>Bugun 32 ta sotildi</p>
+                        </div>
+                        <strong>32</strong>
+                    </div>
+
+                    <div class="popular-food">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200" alt="Burger">
+                        <div>
+                            <h3>Classic Burger</h3>
+                            <p>Bugun 27 ta sotildi</p>
+                        </div>
+                        <strong>27</strong>
+                    </div>
+
+                    <div class="popular-food">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=200" alt="Salat">
+                        <div>
+                            <h3>Fresh Salat</h3>
+                            <p>Bugun 19 ta sotildi</p>
+                        </div>
+                        <strong>19</strong>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="menu">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">MENYU BOSHQARUVI</p>
+                        <h2>Restoran taomlari</h2>
+                    </div>
+                    <button class="gold-button" id="menuButton">Yangi taom qo'shish</button>
+                </div>
+
+                <div class="food-grid">
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500" alt="Osh">
+                        <div class="food-info">
+                            <span class="food-category">Milliy taom</span>
+                            <h3>O'zbek palovi</h3>
+                            <p>An'anaviy mazali milliy osh.</p>
+                            <div class="food-bottom">
+                                <strong>45 000 so'm</strong>
+                                <span>Mavjud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500" alt="Pizza">
+                        <div class="food-info">
+                            <span class="food-category">Fast food</span>
+                            <h3>Italian Pizza</h3>
+                            <p>Pishloqli va mazali italyan pizzasi.</p>
+                            <div class="food-bottom">
+                                <strong>85 000 so'm</strong>
+                                <span>Mavjud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+                        <div class="food-info">
+                            <span class="food-category">Fast food</span>
+                            <h3>Classic Burger</h3>
+                            <p>Go'shtli va yangi sabzavotli burger.</p>
+                            <div class="food-bottom">
+                                <strong>55 000 so'm</strong>
+                                <span>Mavjud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500" alt="Salat">
+                        <div class="food-info">
+                            <span class="food-category">Salatlar</span>
+                            <h3>Fresh Salat</h3>
+                            <p>Yangi sabzavotlardan tayyorlangan.</p>
+                            <div class="food-bottom">
+                                <strong>28 000 so'm</strong>
+                                <span>Mavjud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500" alt="Steyk">
+                        <div class="food-info">
+                            <span class="food-category">Issiq taom</span>
+                            <h3>Mol go'shti steyk</h3>
+                            <p>Maxsus usulda pishirilgan steyk.</p>
+                            <div class="food-bottom">
+                                <strong>120 000 so'm</strong>
+                                <span>Mavjud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500" alt="Desert">
+                        <div class="food-info">
+                            <span class="food-category">Desert</span>
+                            <h3>Shirin desert</h3>
+                            <p>Yengil va mazali shirinlik.</p>
+                            <div class="food-bottom">
+                                <strong>32 000 so'm</strong>
+                                <span>Mavjud</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="tables">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">ZAL BOSHQARUVI</p>
+                        <h2>Stollar holati</h2>
+                    </div>
+                    <span class="small-label">Jami 12 ta stol</span>
+                </div>
+
+                <div class="tables-grid">
+                    <div class="table-card available">
+                        <span>01</span>
+                        <h3>Stol 01</h3>
+                        <p>Bo'sh</p>
+                    </div>
+
+                    <div class="table-card busy">
+                        <span>02</span>
+                        <h3>Stol 02</h3>
+                        <p>Band</p>
+                    </div>
+
+                    <div class="table-card available">
+                        <span>03</span>
+                        <h3>Stol 03</h3>
+                        <p>Bo'sh</p>
+                    </div>
+
+                    <div class="table-card busy">
+                        <span>04</span>
+                        <h3>Stol 04</h3>
+                        <p>Band</p>
+                    </div>
+
+                    <div class="table-card available">
+                        <span>05</span>
+                        <h3>Stol 05</h3>
+                        <p>Bo'sh</p>
+                    </div>
+
+                    <div class="table-card busy">
+                        <span>06</span>
+                        <h3>Stol 06</h3>
+                        <p>Band</p>
+                    </div>
+
+                    <div class="table-card available">
+                        <span>07</span>
+                        <h3>Stol 07</h3>
+                        <p>Bo'sh</p>
+                    </div>
+
+                    <div class="table-card available">
+                        <span>08</span>
+                        <h3>Stol 08</h3>
+                        <p>Bo'sh</p>
+                    </div>
+
+                    <div class="table-card busy">
+                        <span>09</span>
+                        <h3>Stol 09</h3>
+                        <p>Band</p>
+                    </div>
+
+                    <div class="table-card available">
+                        <span>10</span>
+                        <h3>Stol 10</h3>
+                        <p>Bo'sh</p>
+                    </div>
+
+                    <div class="table-card busy">
+                        <span>11</span>
+                        <h3>Stol 11</h3>
+                        <p>Band</p>
+                    </div>
+
+                    <div class="table-card available">
+                        <span>12</span>
+                        <h3>Stol 12</h3>
+                        <p>Bo'sh</p>
+                    </div>
+                </div>
+
+                <div class="table-legend">
+                    <span><i class="green-dot"></i> Bo'sh stol</span>
+                    <span><i class="red-dot"></i> Band stol</span>
+                </div>
+            </section>
+
+            <section class="content-section" id="staff">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">JAMOA</p>
+                        <h2>Restoran xodimlari</h2>
+                    </div>
+                    <button class="gold-button" id="staffButton">Xodim qo'shish</button>
+                </div>
+
+                <div class="staff-grid" id="staffList">
+                    <div class="staff-card">
+                        <div class="staff-avatar">A</div>
+                        <div>
+                            <h3>Akmal Karimov</h3>
+                            <p>Bosh oshpaz</p>
+                            <span class="staff-online">Ishda</span>
+                        </div>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-avatar">M</div>
+                        <div>
+                            <h3>Madina Aliyeva</h3>
+                            <p>Ofitsiant</p>
+                            <span class="staff-online">Ishda</span>
+                        </div>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-avatar">J</div>
+                        <div>
+                            <h3>Javohir Sobirov</h3>
+                            <p>Administrator</p>
+                            <span class="staff-online">Ishda</span>
+                        </div>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-avatar">S</div>
+                        <div>
+                            <h3>Sevara Xasanova</h3>
+                            <p>Kassir</p>
+                            <span class="staff-offline">Dam olishda</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="inventory">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">OMBORXONA</p>
+                        <h2>Mahsulotlar nazorati</h2>
+                    </div>
+                    <button class="outline-button">Omborni ko'rish</button>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Mahsulot</th>
+                                <th>Miqdori</th>
+                                <th>O'lchov</th>
+                                <th>Holati</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Guruch</td>
+                                <td>45</td>
+                                <td>kg</td>
+                                <td><span class="status completed">Yetarli</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Go'sht</td>
+                                <td>8</td>
+                                <td>kg</td>
+                                <td><span class="status waiting">Kam qoldi</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Pomidor</td>
+                                <td>25</td>
+                                <td>kg</td>
+                                <td><span class="status completed">Yetarli</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Yog'</td>
+                                <td>3</td>
+                                <td>litr</td>
+                                <td><span class="status waiting">Kam qoldi</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Un</td>
+                                <td>60</td>
+                                <td>kg</td>
+                                <td><span class="status completed">Yetarli</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="content-section" id="customers">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">MIJOZLAR</p>
+                        <h2>Doimiy mijozlar</h2>
+                    </div>
+                </div>
+
+                <div class="customer-grid">
+                    <div class="customer-card">
+                        <div class="customer-avatar">A</div>
+                        <h3>Ali Valiyev</h3>
+                        <p>12 marta tashrif buyurgan</p>
+                        <strong>VIP mijoz</strong>
+                    </div>
+
+                    <div class="customer-card">
+                        <div class="customer-avatar">M</div>
+                        <h3>Madina Aliyeva</h3>
+                        <p>9 marta tashrif buyurgan</p>
+                        <strong>Doimiy mijoz</strong>
+                    </div>
+
+                    <div class="customer-card">
+                        <div class="customer-avatar">J</div>
+                        <h3>Jasur Karimov</h3>
+                        <p>7 marta tashrif buyurgan</p>
+                        <strong>Doimiy mijoz</strong>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="reservations">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">OLDINDAN BAND QILISH</p>
+                        <h2>Stol bronlari</h2>
+                    </div>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Mijoz</th>
+                                <th>Sana</th>
+                                <th>Vaqt</th>
+                                <th>Mehmonlar</th>
+                                <th>Stol</th>
+                                <th>Holati</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Azizbek</td>
+                                <td>10.12.2026</td>
+                                <td>18:00</td>
+                                <td>4 kishi</td>
+                                <td>03</td>
+                                <td><span class="status completed">Tasdiqlangan</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Shahnoza</td>
+                                <td>10.12.2026</td>
+                                <td>19:30</td>
+                                <td>2 kishi</td>
+                                <td>07</td>
+                                <td><span class="status waiting">Kutilmoqda</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Bekzod</td>
+                                <td>11.12.2026</td>
+                                <td>20:00</td>
+                                <td>6 kishi</td>
+                                <td>10</td>
+                                <td><span class="status completed">Tasdiqlangan</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="two-columns" id="expenses">
+                <div class="panel">
+                    <div class="section-heading">
+                        <div>
+                            <p class="gold-text">MOLIYAVIY NAZORAT</p>
+                            <h2>Oylik xarajatlar</h2>
+                        </div>
+                    </div>
+
+                    <div class="expense-item">
+                        <span>Mahsulotlar</span>
+                        <strong>8 500 000 so'm</strong>
+                    </div>
+
+                    <div class="expense-item">
+                        <span>Ijara to'lovi</span>
+                        <strong>4 000 000 so'm</strong>
+                    </div>
+
+                    <div class="expense-item">
+                        <span>Elektr energiyasi</span>
+                        <strong>850 000 so'm</strong>
+                    </div>
+
+                    <div class="expense-item">
+                        <span>Xodimlar maoshi</span>
+                        <strong>12 000 000 so'm</strong>
+                    </div>
+
+                    <div class="expense-total">
+                        <span>Umumiy xarajat</span>
+                        <h2>25 350 000 so'm</h2>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <div class="section-heading">
+                        <div>
+                            <p class="gold-text">BUGUNGI VAZIFALAR</p>
+                            <h2>Kunlik ishlar</h2>
+                        </div>
+                    </div>
+
+                    <div class="task-item">
+                        <span class="task-check">✓</span>
+                        <p>Restoran zalini tayyorlash</p>
+                    </div>
+
+                    <div class="task-item">
+                        <span class="task-check">✓</span>
+                        <p>Mahsulotlarni tekshirish</p>
+                    </div>
+
+                    <div class="task-item">
+                        <span class="task-pending">!</span>
+                        <p>Ombor hisobotini tayyorlash</p>
+                    </div>
+
+                    <div class="task-item">
+                        <span class="task-pending">!</span>
+                        <p>Kunlik daromadni hisoblash</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="reports">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">TAHLIL VA NATIJALAR</p>
+                        <h2>Restoran hisoboti</h2>
+                    </div>
+                </div>
+
+                <div class="report-grid">
+                    <div class="report-card">
+                        <p>Jami buyurtmalar</p>
+                        <h2>3 240</h2>
+                        <span>Ushbu oy</span>
+                    </div>
+
+                    <div class="report-card">
+                        <p>Umumiy daromad</p>
+                        <h2>96 mln</h2>
+                        <span>Ushbu oy</span>
+                    </div>
+
+                    <div class="report-card">
+                        <p>O'rtacha chek</p>
+                        <h2>75 000</h2>
+                        <span>Bir buyurtma</span>
+                    </div>
+
+                    <div class="report-card">
+                        <p>Mijozlar soni</p>
+                        <h2>1 850</h2>
+                        <span>Ushbu oy</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">HAMKORLAR</p>
+                        <h2>Mahsulot yetkazib beruvchilar</h2>
+                    </div>
+                </div>
+
+                <div class="supplier-grid">
+                    <div class="supplier-card">
+                        <h3>Fresh Market</h3>
+                        <p>Sabzavot va mevalar</p>
+                        <span>+998 90 900 90 90</span>
+                    </div>
+
+                    <div class="supplier-card">
+                        <h3>Meat House</h3>
+                        <p>Go'sht mahsulotlari</p>
+                        <span>+998 88 888 80 80</span>
+                    </div>
+
+                    <div class="supplier-card">
+                        <h3>Food Service</h3>
+                        <p>Oziq-ovqat mahsulotlari</p>
+                        <span>+998 70 070 70 70</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">ISH JADVALI</p>
+                        <h2>Xodimlar smenasi</h2>
+                    </div>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Xodim</th>
+                                <th>Lavozim</th>
+                                <th>Boshlanish</th>
+                                <th>Tugash</th>
+                                <th>Holati</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Akmal Karimov</td>
+                                <td>Oshpaz</td>
+                                <td>09:00</td>
+                                <td>18:00</td>
+                                <td><span class="status completed">Ishda</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Madina Aliyeva</td>
+                                <td>Ofitsiant</td>
+                                <td>10:00</td>
+                                <td>19:00</td>
+                                <td><span class="status completed">Ishda</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Sevara Xasanova</td>
+                                <td>Kassir</td>
+                                <td>12:00</td>
+                                <td>21:00</td>
+                                <td><span class="status waiting">Dam olishda</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">MIJOZLAR FIKRI</p>
+                        <h2>So'nggi izohlar</h2>
+                    </div>
+                </div>
+
+                <div class="feedback-grid">
+                    <div class="feedback-card">
+                        <div class="stars">★★★★★</div>
+                        <p>Taomlar juda mazali, xizmat ko'rsatish ham a'lo darajada.</p>
+                        <h3>Ali Valiyev</h3>
+                    </div>
+
+                    <div class="feedback-card">
+                        <div class="stars">★★★★★</div>
+                        <p>Restoran juda chiroyli va shinam. Yana kelamiz.</p>
+                        <h3>Madina Aliyeva</h3>
+                    </div>
+
+                    <div class="feedback-card">
+                        <div class="stars">★★★★☆</div>
+                        <p>Ovqatlar yaxshi, xodimlar juda xushmuomala.</p>
+                        <h3>Jasur Karimov</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section restaurant-info">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">BIZ HAQIMIZDA</p>
+                        <h2>Restoran ma'lumotlari</h2>
+                    </div>
+                </div>
+
+                <div class="info-grid">
+                    <div>
+                        <span>Restoran nomi</span>
+                        <h3>LAVISTA Restaurant</h3>
+                    </div>
+
+                    <div>
+                        <span>Telefon raqam</span>
+                        <h3>+998 55 555 55 55</h3>
+                    </div>
+
+                    <div>
+                        <span>Manzil</span>
+                        <h3>Namangan shahri</h3>
+                    </div>
+
+                    <div>
+                        <span>Ish vaqti</span>
+                        <h3>09:00 - 23:00</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="settings">
+                <div class="section-heading">
+                    <div>
+                        <p class="gold-text">SHAXSIY BOSHQARUV</p>
+                        <h2>Administrator sozlamalari</h2>
+                    </div>
+                </div>
+
+                <div class="settings-box">
+                    <div>
+                        <h3>Administrator profili</h3>
+                        <p>Restoran boshqaruvchisi ma'lumotlari.</p>
+                    </div>
+
+                    <div>
+                        <h3>Bildirishnomalar</h3>
+                        <p>Yangi buyurtmalar haqida xabar olish.</p>
+                    </div>
+
+                    <div>
+                        <h3>Hisobotlar</h3>
+                        <p>Kunlik va oylik hisobotlarni kuzatish.</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <div class="footer-logo">
+                    <h2>LAVISTA</h2>
+                    <p>RESTAURANT MANAGEMENT</p>
+                </div>
+
+                <p>© 2026 LAVISTA Restaurant. Barcha huquqlar himoyalangan.</p>
+                <a href="#dashboard">Yuqoriga qaytish</a>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
